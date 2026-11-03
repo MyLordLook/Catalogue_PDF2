@@ -1,0 +1,278 @@
+[
+  {
+    "name": "BIRDS",
+    "detail": 2,
+    "variation": 3,
+    "colors": [
+      "BLACK",
+      "GREEN",
+      "BROWN"
+    ],
+    "price": "₹ 699",
+    "section": "02",
+    "code": "LL-01",
+    "variant_assets": [
+      "assets/variants/LL-01-BLACK.png",
+      "assets/variants/LL-01-GREEN.png",
+      "assets/variants/LL-01-BROWN.png"
+    ]
+  },
+  {
+    "name": "CAFFEINE",
+    "detail": 4,
+    "variation": 5,
+    "colors": [
+      "BLACK",
+      "GREEN"
+    ],
+    "price": "₹ 599",
+    "section": "01",
+    "code": "LL-02",
+    "variant_assets": [
+      "assets/variants/LL-02-BLACK.png",
+      "assets/variants/LL-02-GREEN.png"
+    ]
+  },
+  {
+    "name": "EMPLOYEE OF THE MONTH",
+    "detail": 6,
+    "variation": 7,
+    "colors": [
+      "BEIGE"
+    ],
+    "price": "₹ 599",
+    "section": "04",
+    "code": "LL-03",
+    "variant_assets": [
+      "assets/variants/LL-03-BEIGE.png"
+    ]
+  },
+  {
+    "name": "ASCENT",
+    "detail": 8,
+    "variation": 9,
+    "colors": [
+      "BLACK",
+      "WHITE",
+      "RED"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-04",
+    "variant_assets": [
+      "assets/variants/LL-04-BLACK.png",
+      "assets/variants/LL-04-WHITE.png",
+      "assets/variants/LL-04-RED.png"
+    ]
+  },
+  {
+    "name": "BULL",
+    "detail": 10,
+    "variation": 11,
+    "colors": [
+      "RED"
+    ],
+    "price": "₹ 499",
+    "section": "02",
+    "code": "LL-05",
+    "variant_assets": [
+      "assets/variants/LL-05-RED.png"
+    ]
+  },
+  {
+    "name": "MOMENT OF PEACE",
+    "detail": 12,
+    "variation": 13,
+    "colors": [
+      "BLACK",
+      "WHITE",
+      "BROWN"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-06",
+    "variant_assets": [
+      "assets/variants/LL-06-BLACK.png",
+      "assets/variants/LL-06-WHITE.png",
+      "assets/variants/LL-06-BROWN.png"
+    ]
+  },
+  {
+    "name": "MONDAY",
+    "detail": 14,
+    "variation": 15,
+    "colors": [
+      "WHITE"
+    ],
+    "price": "₹ 559",
+    "section": "02",
+    "code": "LL-07",
+    "variant_assets": [
+      "assets/variants/LL-07-WHITE.png"
+    ]
+  },
+  {
+    "name": "GRIEF",
+    "detail": 16,
+    "variation": 17,
+    "colors": [
+      "WHITE",
+      "BEIGE"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-08",
+    "variant_assets": [
+      "assets/variants/LL-08-WHITE.png",
+      "assets/variants/LL-08-BEIGE.png"
+    ]
+  },
+  {
+    "name": "BACK",
+    "detail": 18,
+    "variation": 19,
+    "colors": [
+      "BLACK"
+    ],
+    "price": "₹ 559",
+    "section": "02",
+    "code": "LL-09",
+    "variant_assets": [
+      "assets/variants/LL-09-BLACK.png"
+    ]
+  },
+  {
+    "name": "SUNDARI",
+    "detail": 20,
+    "variation": 21,
+    "colors": [
+      "WHITE",
+      "BLACK"
+    ],
+    "price": "₹ 559",
+    "section": "03",
+    "code": "LL-10",
+    "variant_assets": [
+      "assets/variants/LL-10-WHITE.png",
+      "assets/variants/LL-10-BLACK.png"
+    ]
+  },
+  {
+    "name": "DOLPHIN",
+    "detail": 22,
+    "variation": 23,
+    "colors": [
+      "LAVENDER"
+    ],
+    "price": "₹ 599",
+    "section": "02",
+    "code": "LL-11",
+    "variant_assets": [
+      "assets/variants/LL-11-LAVENDER.png"
+    ]
+  },
+  {
+    "name": "VENI VIDI VICI",
+    "detail": 24,
+    "variation": 25,
+    "colors": [
+      "BLACK"
+    ],
+    "price": "₹ 699",
+    "section": "03",
+    "code": "LL-12",
+    "variant_assets": [
+      "assets/variants/LL-12-BLACK.png"
+    ]
+  },
+  {
+    "name": "MEET DINO",
+    "detail": 26,
+    "variation": 27,
+    "colors": [
+      "BLACK"
+    ],
+    "price": "₹ 599",
+    "section": "02",
+    "code": "LL-13",
+    "variant_assets": [
+      "assets/variants/LL-13-BLACK.png"
+    ]
+  },
+  {
+    "name": "WORK IN PROGRESS",
+    "detail": 28,
+    "variation": 29,
+    "colors": [
+      "WHITE",
+      "BLACK"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-14",
+    "variant_assets": [
+      "assets/variants/LL-14-WHITE.png",
+      "assets/variants/LL-14-BLACK.png"
+    ]
+  },
+  {
+    "name": "DREAM REALITY",
+    "detail": 30,
+    "variation": 31,
+    "colors": [
+      "BLACK",
+      "WHITE"
+    ],
+    "price": "₹ 699",
+    "section": "02",
+    "code": "LL-15",
+    "variant_assets": [
+      "assets/variants/LL-15-BLACK.png",
+      "assets/variants/LL-15-WHITE.png"
+    ]
+  },
+  {
+    "name": "WAVE OF KANAGAWA",
+    "detail": 32,
+    "variation": 33,
+    "colors": [
+      "WHITE",
+      "BEIGE"
+    ],
+    "price": "₹ 699",
+    "section": "03",
+    "code": "LL-16",
+    "variant_assets": [
+      "assets/variants/LL-16-WHITE.png",
+      "assets/variants/LL-16-BEIGE.png"
+    ]
+  },
+  {
+    "name": "SPIDY",
+    "detail": 34,
+    "variation": 35,
+    "colors": [
+      "RED"
+    ],
+    "price": "₹ 499",
+    "section": "02",
+    "code": "LL-17",
+    "variant_assets": [
+      "assets/variants/LL-17-RED.png"
+    ]
+  },
+  {
+    "name": "HOPE",
+    "detail": 36,
+    "variation": 37,
+    "colors": [
+      "NAVY BLUE"
+    ],
+    "price": "₹ 699",
+    "section": "03",
+    "code": "LL-18",
+    "variant_assets": [
+      "assets/variants/LL-18-NAVY-BLUE.png"
+    ]
+  }
+]
